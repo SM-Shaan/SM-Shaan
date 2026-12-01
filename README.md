@@ -1,4 +1,4 @@
-<picture>
+<picture> 
   <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg"/>
   <img src="./assets/terminal-light.svg" width="100%" alt="whoami: Sha Newaz Mahmud, Software Engineer, AI/ML, NLP Research. Associate (AI) at BdOSN, Research Fellow at ARIBD."/>
 </picture>
